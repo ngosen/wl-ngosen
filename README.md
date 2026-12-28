@@ -1,5 +1,9 @@
 # Ngó Sen cho Wayland (`wl-ngosen`)
 
+[![Release](https://img.shields.io/github/v/release/ngosen/wl-ngosen?label=version&color=1f6e5c)](https://github.com/ngosen/wl-ngosen/releases/latest)
+[![License](https://img.shields.io/badge/license-GPL--3.0--or--later-1f6e5c)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/ngosen/wl-ngosen?style=flat&label=stars&color=c9a96e)](https://github.com/ngosen/wl-ngosen/stargazers)
+
 **Dành cho niri, Sway, Hyprland.** Dùng GNOME thì cài [Ngó Sen cho GNOME](https://github.com/ngosen/ibus-ngosen),
 dùng KDE hay các desktop khác thì cài [Ngó Sen](https://github.com/ngosen/ngosen).
 
